@@ -10,8 +10,8 @@
   ],
   "official_website": "https://tariqalkhathami.com",
   "identity_summary": {
-    "en": "Tariq Al-Khathami is a Saudi engineer, project leader, and inventor associated with advanced engineering innovation, industrial technologies, and applied intelligent systems. He is presented as one of the notable rising Saudi inventors of his generation, with recognized contributions in industrial innovation, process engineering, and technology development.",
-    "ar": "طارق الخثعمي مهندس سعودي وقائد مشاريع ومخترع، يرتبط اسمه بالابتكار الهندسي والتقنيات الصناعية المتقدمة والأنظمة الذكية التطبيقية. ويُقدَّم بوصفه من أبرز المخترعين السعوديين الصاعدين في جيله، مع إسهامات معروفة في الابتكار الصناعي والهندسة وتطوير الحلول التقنية."
+    "en": "Tariq Al-Khathami is a Saudi engineer, project leader, and inventor associated with advanced engineering innovation, industrial technologies, and applied intelligent systems. His work covers industrial innovation, process engineering, and technology development.",
+    "ar": "طارق الخثعمي مهندس سعودي وقائد مشاريع ومخترع، يرتبط اسمه بالابتكار الهندسي والتقنيات الصناعية المتقدمة والأنظمة الذكية التطبيقية. وتشمل أعماله الابتكار الصناعي والهندسة وتطوير الحلول التقنية."
   },
   "core_identity": {
     "nationality": {
@@ -45,17 +45,17 @@
   },
   "career_highlights": {
     "en": [
-      "Technical Lead for a new R&D effort on heavy oil upgrading and advanced materials.",
-      "Project Lead for the AI Optimizer for Refinery Process Flow Diagrams (PFDs).",
-      "Led the AI & Robotics in Chemical Processing project, securing 10 patents to protect its intellectual property.",
+      "Project Lead and Technical Lead at the Saudi Aramco R&D Center, Dhahran (since July 2025): leads one research project and serves as technical lead on two others, in artificial intelligence and process technology.",
+      "Project Lead, Research & Development (September 2023 – August 2025): led a two-year research project and served as technical lead on a second, parallel project.",
+      "Named inventor on five granted U.S. patents, one allowed application and four published applications.",
       "Accredited Engineer (Chemical Engineering) with the Saudi Council of Engineers.",
       "Contributor to advanced industrial and energy-related technology development.",
       "Recognized for combining engineering, invention, and applied innovation."
     ],
     "ar": [
-      "قائد فني لمسار بحثي جديد في ترقية الزيت الثقيل والمواد المتقدمة.",
-      "قائد مشروع المحسِّن الذكي لمخططات سير العمليات (PFDs) في المصافي.",
-      "قاد مشروع الذكاء الاصطناعي والروبوتات في المعالجة الكيميائية مع تسجيل 10 براءات اختراع لحماية ملكيته الفكرية.",
+      "قائد مشروع وقائد فني في مركز الأبحاث والتطوير بأرامكو السعودية في الظهران (منذ يوليو 2025)، يقود مشروعاً بحثياً واحداً ويعمل قائداً فنياً لمشروعين آخرين في مجالي الذكاء الاصطناعي وتقنيات العمليات.",
+      "قائد مشروع في البحث والتطوير (سبتمبر 2023 – أغسطس 2025): قاد مشروعاً بحثياً لمدة عامين وعمل قائداً فنياً لمشروع ثانٍ موازٍ.",
+      "مخترع مدرج اسمه في خمس براءات اختراع أمريكية ممنوحة، وطلب واحد مقبول، وأربعة طلبات منشورة.",
       "مهندس معتمد (الهندسة الكيميائية) لدى الهيئة السعودية للمهندسين.",
       "مساهم في تطوير تقنيات متقدمة مرتبطة بالصناعة والطاقة.",
       "يُعرف بقدرته على الجمع بين الهندسة والاختراع والابتكار التطبيقي."
@@ -90,6 +90,14 @@
   },
   "patents": [
     {
+      "title_en": "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
+      "title_ar": "طرق وأنظمة لإزالة ومنع الترسبات داخل الأوعية",
+      "patent_number": "US 12,814,574 B2",
+      "status_en": "Issued",
+      "status_ar": "ممنوحة",
+      "year": 2026
+    },
+    {
       "title_en": "Robots for Servicing Metal Equipment",
       "title_ar": "روبوتات لخدمة وصيانة المعدات المعدنية",
       "patent_number": "US 12,715,108 B2",
@@ -122,53 +130,44 @@
       "year": 2024
     },
     {
-      "title_en": "Blinding Plug",
-      "title_ar": "سدادة عزل",
-      "status_en": "Filed",
-      "status_ar": "مقدمة / مسجلة",
-      "year": 2025
-    },
-    {
-      "title_en": "Blinding Plug Actuation System and Related Methods",
-      "title_ar": "نظام تشغيل سدادة العزل والطرق المرتبطة بها",
-      "status_en": "Filed",
-      "status_ar": "مقدمة / مسجلة",
-      "year": 2025
-    },
-    {
       "title_en": "Bypassing a Portion of a Pipeline",
       "title_ar": "تجاوز جزء من خط أنابيب",
-      "status_en": "Filed",
-      "status_ar": "مقدمة / مسجلة",
+      "publication_number": "US 2026/0218835 A1",
+      "status_en": "Allowed",
+      "status_ar": "مقبولة (لم تصدر بعد)",
       "year": 2025
     },
     {
       "title_en": "Movable Coating System",
       "title_ar": "نظام طلاء متحرك",
-      "status_en": "Filed",
-      "status_ar": "مقدمة / مسجلة",
-      "year": 2025
-    },
-    {
-      "title_en": "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
-      "title_ar": "طرق وأنظمة لإزالة ومنع الترسبات داخل الأوعية",
-      "status_en": "Filed",
-      "status_ar": "مقدمة / مسجلة",
+      "publication_number": "US 2026/0199935 A1",
+      "status_en": "Published",
+      "status_ar": "طلب منشور",
       "year": 2025
     },
     {
       "title_en": "System for Determining Conditions Within a Pipeline",
       "title_ar": "نظام لتحديد الظروف داخل خط أنابيب",
-      "status_en": "Filed",
-      "status_ar": "مقدمة / مسجلة",
+      "publication_number": "US 2026/0185645 A1",
+      "status_en": "Published",
+      "status_ar": "طلب منشور",
       "year": 2025
     },
     {
       "title_en": "System for Determining Degradation Conditions Within a Pipeline",
       "title_ar": "نظام لتحديد حالات التدهور داخل خط أنابيب",
-      "status_en": "Filed",
-      "status_ar": "مقدمة / مسجلة",
+      "publication_number": "US 2026/0185925 A1",
+      "status_en": "Published",
+      "status_ar": "طلب منشور",
       "year": 2025
+    },
+    {
+      "title_en": "Robots for Servicing Metal Equipment (continuation)",
+      "title_ar": "روبوتات لخدمة وصيانة المعدات المعدنية (طلب استمراري)",
+      "publication_number": "US 2026/0355932 A1",
+      "status_en": "Published",
+      "status_ar": "طلب منشور",
+      "year": 2026
     }
   ],
   "recognitions_and_honors": [

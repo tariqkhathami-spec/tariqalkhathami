@@ -37,9 +37,11 @@
     "bachelor_gpa": "3.56 / 4"
   },
   "innovation_profile": {
-    "total_patents": 11,
-    "granted_patents": 4,
-    "filed_applications": 7,
+    "total_patents": 10,
+    "granted_patents": 5,
+    "allowed_applications": 1,
+    "published_applications": 4,
+    "summary": "Five granted U.S. patents, one allowed application and four published applications; all assigned to Saudi Arabian Oil Company, with several co-inventors",
     "patent_authority": "USPTO",
     "innovation_fields": [
       "Energy Technologies",
@@ -50,10 +52,10 @@
     ]
   },
   "patent_highlights": [
+    "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
     "Systems and Processes for Chemical Processing",
     "Robots for Servicing Metal Equipment",
     "Reactive Deasphalting Process",
-    "Blinding Plug",
     "Pipeline Valve Systems and Methods",
     "Movable Coating System"
   ],

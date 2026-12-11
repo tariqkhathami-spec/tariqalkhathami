@@ -44,6 +44,12 @@
   },
   "patents": [
     {
+      "title": "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
+      "patent_number": "US 12,814,574 B2",
+      "status": "Issued",
+      "year": 2026
+    },
+    {
       "title": "Robots for Servicing Metal Equipment",
       "patent_number": "US 12,715,108 B2",
       "status": "Issued",
@@ -68,39 +74,34 @@
       "year": 2024
     },
     {
-      "title": "Blinding Plug",
-      "status": "Filed",
-      "year": 2025
-    },
-    {
-      "title": "Blinding Plug Actuation System and Related Methods",
-      "status": "Filed",
-      "year": 2025
-    },
-    {
       "title": "Bypassing a Portion of a Pipeline",
-      "status": "Filed",
+      "publication_number": "US 2026/0218835 A1",
+      "status": "Allowed",
       "year": 2025
     },
     {
       "title": "Movable Coating System",
-      "status": "Filed",
-      "year": 2025
-    },
-    {
-      "title": "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
-      "status": "Filed",
+      "publication_number": "US 2026/0199935 A1",
+      "status": "Published",
       "year": 2025
     },
     {
       "title": "System for Determining Conditions Within a Pipeline",
-      "status": "Filed",
+      "publication_number": "US 2026/0185645 A1",
+      "status": "Published",
       "year": 2025
     },
     {
       "title": "System for Determining Degradation Conditions Within a Pipeline",
-      "status": "Filed",
+      "publication_number": "US 2026/0185925 A1",
+      "status": "Published",
       "year": 2025
+    },
+    {
+      "title": "Robots for Servicing Metal Equipment (continuation)",
+      "publication_number": "US 2026/0355932 A1",
+      "status": "Published",
+      "year": 2026
     }
   ],
   "honors": [

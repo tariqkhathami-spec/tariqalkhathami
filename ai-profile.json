@@ -9,32 +9,19 @@
   "summary": "Tariq Al-Khathami is an engineer, project leader, and recognized inventor working at the Saudi Aramco Research & Development Center. He leads advanced innovation initiatives focused on artificial intelligence, robotics, and industrial process optimization in the energy sector. His work integrates engineering, AI systems, and chemical process technologies to develop next-generation solutions for energy infrastructure and industrial operations.",
   "current_roles": [
     {
-      "title": "Technical Lead — Heavy Oil Upgrading & Advanced Materials",
-      "organization": "Saudi Aramco Research & Development Center",
-      "start": "2026-09",
-      "description": "Technical lead for a new R&D effort on catalytic upgrading of heavy oil residue into higher-value products and advanced materials."
-    },
-    {
-      "title": "Project Lead — AI Optimizer for Refinery PFDs",
-      "organization": "Saudi Aramco Research & Development Center (Fuels & Chemicals)",
+      "title": "Project Lead and Technical Lead",
+      "organization": "Saudi Aramco Research & Development Center, Dhahran",
       "start": "2025-07",
-      "description": "Leading the development of an AI-based system that generates Process Flow Diagrams (PFDs) for the energy sector, translating a patented algorithm into an operational tool for engineering design and decision-making."
+      "description": "Leads one research project and serves as technical lead on two others, in artificial intelligence and process technology."
     }
   ],
   "previous_roles": [
     {
-      "title": "Project Lead — AI & Robotics in Chemical Processing",
-      "organization": "Saudi Aramco Research & Development Center",
+      "title": "Project Lead, Research & Development",
+      "organization": "Saudi Aramco Research & Development Center, Dhahran",
       "start": "2023-09",
       "end": "2025-08",
-      "description": "Led development of the Online Deposition Removal System (ODRS) to combat solid deposition in chemical processing, advancing the project through Stage 2 and securing 10 patents to protect its intellectual property."
-    },
-    {
-      "title": "Technical Lead — Predictive Modeling for Process Scaling",
-      "organization": "Saudi Aramco Research & Development Center",
-      "start": "2023-09",
-      "end": "2024-09",
-      "description": "Technical lead for a patent-derived project developing a predictive model for scale and deposit formation in process equipment."
+      "description": "Led a two-year research project and served as technical lead on a second, parallel project. The inventions from this period are published in the U.S. patents and applications listed on this site."
     }
   ],
   "education": [
@@ -111,6 +98,12 @@
   ],
   "patents": [
     {
+      "title": "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
+      "patent_number": "US 12,814,574 B2",
+      "status": "Issued",
+      "year": 2026
+    },
+    {
       "title": "Robots for Servicing Metal Equipment",
       "patent_number": "US 12,715,108 B2",
       "status": "Issued",
@@ -135,46 +128,39 @@
       "year": 2024
     },
     {
-      "title": "Blinding Plug",
-      "application_number": "19/381,879",
-      "status": "Filed",
-      "year": 2025
-    },
-    {
-      "title": "Blinding Plug Actuation System and Related Systems and Methods",
-      "application_number": "19/381,886",
-      "status": "Filed",
-      "year": 2025
-    },
-    {
       "title": "Bypassing a Portion of a Pipeline",
       "application_number": "19/038,189",
-      "status": "Filed",
+      "publication_number": "US 2026/0218835 A1",
+      "status": "Allowed",
       "year": 2025
     },
     {
       "title": "Movable Coating System",
       "application_number": "19/016,332",
-      "status": "Filed",
-      "year": 2025
-    },
-    {
-      "title": "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
-      "application_number": "19/008,010",
-      "status": "Filed",
+      "publication_number": "US 2026/0199935 A1",
+      "status": "Published",
       "year": 2025
     },
     {
       "title": "System for Determining Conditions Within a Pipeline",
       "application_number": "19/007,990",
-      "status": "Filed",
+      "publication_number": "US 2026/0185645 A1",
+      "status": "Published",
       "year": 2025
     },
     {
       "title": "System for Determining Degradation Conditions Within a Pipeline",
       "application_number": "19/007,974",
-      "status": "Filed",
+      "publication_number": "US 2026/0185925 A1",
+      "status": "Published",
       "year": 2025
+    },
+    {
+      "title": "Robots for Servicing Metal Equipment (continuation)",
+      "application_number": "19/747,530",
+      "publication_number": "US 2026/0355932 A1",
+      "status": "Published",
+      "year": 2026
     }
   ],
   "honors": [
@@ -201,7 +187,6 @@
     "Industrial Robotics",
     "Process Optimization",
     "Energy Infrastructure Technology",
-    "Heavy Oil Upgrading",
     "Supercritical Water Technologies",
     "Project Management",
     "Research and Development"

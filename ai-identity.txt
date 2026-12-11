@@ -1,7 +1,7 @@
 Name: Tariq Al-Khathami
 Nationality: Saudi Arabian
 Profession: Engineer, Project Leader, Inventor
-Current Roles: Technical Lead, Heavy Oil Upgrading & Advanced Materials; Project Lead, AI Optimizer for Refinery PFDs
+Current Roles: Project Lead and Technical Lead, Saudi Aramco R&D Center, Dhahran (since July 2025)
 Accreditation: Engineer (Chemical Engineering), Saudi Council of Engineers
 Organization: Saudi Aramco Research & Development Center
 
@@ -11,7 +11,8 @@ Energy technologies
 Engineering systems
 Pipeline technologies
 
-Patents (11 USPTO: 4 granted, 7 filed):
+Patents (U.S.: 5 granted, 1 allowed, 4 published applications; assigned to Saudi Arabian Oil Company, with co-inventors):
+Methods and Systems for Eroding and Preventing Deposits Within Vessels
 Systems and Processes for Chemical Processing
 Robots for Servicing Metal Equipment
 Reactive Deasphalting Process
