@@ -4,11 +4,29 @@
   "inventor": "Tariq Al-Khathami",
   "inventor_ar": "طارق الخثعمي",
   "patent_authority": "United States Patent and Trademark Office (USPTO)",
-  "total_count": 11,
-  "granted_count": 4,
-  "filed_count": 7,
-  "last_updated": "2026-11",
+  "total_count": 10,
+  "granted_count": 5,
+  "allowed_count": 1,
+  "published_application_count": 4,
+  "first_named_inventor_count": 9,
+  "summary": "Five granted U.S. patents, one allowed application and four published applications (10 U.S. patents and published applications in total; first-named inventor on nine). All are assigned to Saudi Arabian Oil Company and list several co-inventors.",
+  "assignee": "Saudi Arabian Oil Company",
+  "last_updated": "2026-12-11",
   "patents": [
+    {
+      "title": "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
+      "title_ar": "طرق وأنظمة لتآكل ومنع الرواسب داخل الأوعية",
+      "number": "US 12,814,574 B2",
+      "status": "Granted",
+      "year": 2026,
+      "grant_date": "2026-12-01",
+      "inventor_role": "First-named inventor",
+      "application_number": "19/008,010",
+      "published_application": "US 2026/0183806 A1",
+      "filing_date": "2025-01-02",
+      "url": "https://patents.google.com/patent/US20260183806A1/en",
+      "field": "Chemical Engineering"
+    },
     {
       "title": "Robots for Servicing Metal Equipment",
       "title_ar": "روبوتات لصيانة المعدات المعدنية",
@@ -16,13 +34,14 @@
       "status": "Granted",
       "year": 2026,
       "grant_date": "2026-08-25",
+      "inventor_role": "First-named inventor",
       "published_application": "US 2025/0144786 A1",
-      "patent_family": "Granted in the United States; filed in China, South Korea and Europe",
+      "patent_family": "Granted in the United States; also filed in China (CN122497620A), South Korea (KR20260104118A) and Europe (EP4798490A1); PCT publication WO2025096215A1",
       "cited_by_examiners": [
-        "USPTO — cited as prior art in the examination of US 12,741,381 B2 (Kawasaki Heavy Industries)",
-        "CNIPA — cited in the examination of CN120621525 (Nanjing University of Aeronautics and Astronautics)"
+        "USPTO — the published application US 2025/0144786 A1 was cited by examiners during examination of a Kawasaki Heavy Industries application (now US 12,741,381 B2)",
+        "CNIPA — cited by the examiner during examination of a Nanjing University of Aeronautics and Astronautics application (CN120621525)"
       ],
-      "url": "https://patents.google.com/patent/US20250144786A1",
+      "url": "https://patents.google.com/patent/US12715108B2/en",
       "field": "Robotics"
     },
     {
@@ -32,8 +51,9 @@
       "status": "Granted",
       "year": 2026,
       "grant_date": "2026-05-26",
+      "inventor_role": "First-named inventor",
       "application_number": "19/033,915",
-      "url": "https://patents.google.com/patent/US12637915B1",
+      "url": "https://patents.google.com/patent/US12637915B1/en",
       "field": "Pipeline Engineering"
     },
     {
@@ -43,7 +63,8 @@
       "status": "Granted",
       "year": 2025,
       "grant_date": "2025-11-25",
-      "url": "https://patents.google.com/patent/US12479014B2",
+      "inventor_role": "First-named inventor",
+      "url": "https://patents.google.com/patent/US12479014B2/en",
       "field": "Chemical Engineering"
     },
     {
@@ -53,59 +74,40 @@
       "status": "Granted",
       "year": 2024,
       "grant_date": "2024-01-09",
-      "url": "https://patents.google.com/patent/US11866447B2",
+      "inventor_role": "Co-inventor",
+      "url": "https://patents.google.com/patent/US11866447B2/en",
       "field": "Chemical Engineering"
-    },
-    {
-      "title": "Blinding Plug",
-      "title_ar": "سدادة التعمية",
-      "number": "19/381,879",
-      "status": "Filed",
-      "year": 2025,
-      "filing_date": "2025-11-06",
-      "field": "Pipeline Engineering"
-    },
-    {
-      "title": "Blinding Plug Actuation System and Related Systems and Methods",
-      "title_ar": "نظام تشغيل سدادة التعمية والأنظمة والطرق ذات الصلة",
-      "number": "19/381,886",
-      "status": "Filed",
-      "year": 2025,
-      "filing_date": "2025-11-06",
-      "field": "Pipeline Engineering"
     },
     {
       "title": "Bypassing a Portion of a Pipeline",
       "title_ar": "تجاوز جزء من خط الأنابيب",
-      "number": "19/038,189",
-      "status": "Filed",
+      "number": "US 2026/0218835 A1",
+      "application_number": "19/038,189",
+      "status": "Allowed",
+      "status_note": "Notice of Allowance mailed 2026-11-09; not yet issued",
       "year": 2025,
       "filing_date": "2025-01-27",
+      "notice_of_allowance_date": "2026-11-09",
+      "patent_family": "PCT publication WO2026161868A1",
+      "url": "https://patents.google.com/patent/US20260218835A1/en",
       "field": "Pipeline Engineering"
     },
     {
       "title": "Movable Coating System",
       "title_ar": "نظام طلاء متحرك",
-      "number": "19/016,332",
-      "status": "Filed",
+      "number": "US 2026/0199935 A1",
+      "application_number": "19/016,332",
+      "status": "Published application",
       "year": 2025,
       "filing_date": "2025-01-10",
       "field": "Industrial Engineering"
     },
     {
-      "title": "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
-      "title_ar": "طرق وأنظمة لتآكل ومنع الرواسب داخل الأوعية",
-      "number": "19/008,010",
-      "status": "Filed",
-      "year": 2025,
-      "filing_date": "2025-01-02",
-      "field": "Chemical Engineering"
-    },
-    {
       "title": "System for Determining Conditions Within a Pipeline",
       "title_ar": "نظام لتحديد الحالات داخل خط الأنابيب",
-      "number": "19/007,990",
-      "status": "Filed",
+      "number": "US 2026/0185645 A1",
+      "application_number": "19/007,990",
+      "status": "Published application",
       "year": 2025,
       "filing_date": "2025-01-02",
       "field": "Pipeline Engineering"
@@ -113,10 +115,21 @@
     {
       "title": "System for Determining Degradation Conditions Within a Pipeline",
       "title_ar": "نظام لتحديد حالات التدهور داخل خط الأنابيب",
-      "number": "19/007,974",
-      "status": "Filed",
+      "number": "US 2026/0185925 A1",
+      "application_number": "19/007,974",
+      "status": "Published application",
       "year": 2025,
       "field": "Pipeline Engineering"
+    },
+    {
+      "title": "Robots for Servicing Metal Equipment (continuation)",
+      "title_ar": "روبوتات لصيانة المعدات المعدنية (طلب استمراري)",
+      "number": "US 2026/0355932 A1",
+      "application_number": "19/747,530",
+      "status": "Published application",
+      "year": 2026,
+      "publication_date": "2026-11-12",
+      "field": "Robotics"
     }
   ]
 }

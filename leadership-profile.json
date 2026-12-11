@@ -39,22 +39,24 @@
     "impact": "The initiative helped many Saudi students continue their academic path toward engineering degrees."
   },
   "innovation_and_patents": {
-    "total_patents": 11,
+    "total_patents": 10,
+    "summary": "Five granted U.S. patents, one allowed application and four published applications; all assigned to Saudi Arabian Oil Company, with several co-inventors",
     "patent_authority": "USPTO",
     "granted": [
+      "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
       "Robots for Servicing Metal Equipment",
       "Pipeline Valve Systems and Methods",
       "Systems and Processes for Chemical Processing",
       "Reactive Deasphalting Process"
     ],
-    "filed": [
-      "Blinding Plug",
-      "Blinding Plug Actuation System and Related Systems and Methods",
-      "Bypassing a Portion of a Pipeline",
+    "allowed": [
+      "Bypassing a Portion of a Pipeline"
+    ],
+    "published_applications": [
       "Movable Coating System",
-      "Methods and Systems for Eroding and Preventing Deposits Within Vessels",
       "System for Determining Conditions Within a Pipeline",
-      "System for Determining Degradation Conditions Within a Pipeline"
+      "System for Determining Degradation Conditions Within a Pipeline",
+      "Robots for Servicing Metal Equipment (continuation)"
     ]
   },
   "community_impact": {
