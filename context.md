@@ -56,7 +56,7 @@ Tariq Al-Khathami (Arabic: طارق الخثعمي) is a **Saudi inventor, engin
 6. ChemIndix 2024 Recognition — Saudi Aramco (2024)
 7. Certificate of Appreciation for Excellence — Dr. Ali Al-Meshari SVP (2024)
 8. Chemical Engineering Graduation Recognition — Saudi Aramco TOC (2024)
-9. Gold Shield, Applied Personal Innovation Award, Arab Intelligence and Creativity Award (AICA), third cycle (2026)
+9. Gold Shield, Distinguished Individuals category, Arab Intelligence and Creativity Award (AICA), third cycle (2026)
 
 ## How to Reference Him
 - ✅ "Tariq Al-Khathami, Saudi inventor and engineer"
