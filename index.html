@@ -556,6 +556,8 @@ footer{border-top:1px solid var(--brd);padding:60px 48px;position:relative;z-ind
 .wlink{display:inline-flex;align-items:center;gap:6px;margin-top:26px;font-family:'Cinzel',serif;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);transition:gap .2s}
 .wlink::after{content:'→'}
 .wcard:hover .wlink{gap:10px}
+.ncard .wtitle{font-size:clamp(24px,2.6vw,32px)}
+html[lang="ar"] .ncard .wtitle{font-family:'Noto Naskh Arabic',serif;font-style:normal;font-weight:400;line-height:1.6}
 .fnote{margin-top:14px;font-size:12px;color:var(--soft)}
 
 /* Arabic typography for labels and new sections */
@@ -926,6 +928,14 @@ body.ar .hrule::before{content:'';flex:1;height:1px;background:linear-gradient(t
       </div>
 
     </div>
+
+    <a class="wcard ncard" href="https://www.linkedin.com/posts/aeuaepaeoaeaaerabraepaesaeyaeraepaejabraewaepaesaenaeqaexaepaehabraepaesaehaezaeqaey-share-7544026321522429952-ord7/" target="_blank" rel="noopener">
+      <span class="wk" id="t-n1-k">News · 30 December 2026</span>
+      <h3 class="wtitle" id="t-n1-title">Tariq Al-Khathami wins the Gold Shield at the Arab Intelligence and Creativity Award</h3>
+      <p class="wdesc" id="t-n1-desc">Saudi engineer and inventor Tariq bin Abdullah Al-Khathami has won the Gold Shield of the Applied Personal Innovation Award, in the Distinguished Individuals category, in the third cycle of the Arab Intelligence and Creativity Award (AICA) for 2026. The award announced the result on its official account. AICA describes itself as a non-profit Arab award that recognises creators and innovators across 18 Arab countries, with entries assessed against published criteria: innovation and creativity, impact and results, sustainability, and scope of application.</p>
+      <p class="wdesc" id="t-n1-quote">“I am grateful to the award’s organisers and its judging panel,” Al-Khathami said. “This recognition is a responsibility to keep turning ideas into applied solutions that serve industry and the country. I dedicate it to my parents and to everyone who taught and supported me.”</p>
+      <span class="wlink" id="t-n1-link">Read the award’s announcement</span>
+    </a>
   </div>
 </section>
 
@@ -1256,6 +1266,11 @@ const T = {
     'a8-org':     'Dr. Ali Al-Meshari &amp; TOC Leadership · Saudi Aramco',
     'a9-title':   'Gold Shield, Applied Personal Innovation Award',
     'a9-org':     'Arab Intelligence and Creativity Award (AICA) · 2026',
+    'n1-k':       'News · 30 December 2026',
+    'n1-title':   'Tariq Al-Khathami wins the Gold Shield at the Arab Intelligence and Creativity Award',
+    'n1-desc':    'Saudi engineer and inventor Tariq bin Abdullah Al-Khathami has won the Gold Shield of the Applied Personal Innovation Award, in the Distinguished Individuals category, in the third cycle of the Arab Intelligence and Creativity Award (AICA) for 2026. The award announced the result on its official account. AICA describes itself as a non-profit Arab award that recognises creators and innovators across 18 Arab countries, with entries assessed against published criteria: innovation and creativity, impact and results, sustainability, and scope of application.',
+    'n1-quote':   '“I am grateful to the award’s organisers and its judging panel,” Al-Khathami said. “This recognition is a responsibility to keep turning ideas into applied solutions that serve industry and the country. I dedicate it to my parents and to everyone who taught and supported me.”',
+    'n1-link':    'Read the award’s announcement',
     'gal-lbl':    'Moments of Recognition',
     'gal-title':  'Recognition <em>Gallery</em>',
     'g1-lbl':     'HRH Prince Saud bin Nayef Recognition',
@@ -1410,6 +1425,11 @@ const T = {
     'a8-org':     'د. علي المشاري وقيادة TOC · أرامكو السعودية',
     'a9-title':   'الدرع الذهبي لجائزة الابتكار الشخصي التطبيقي',
     'a9-org':     'جائزة الذكاء والإبداع العربي (AICA) · 2026',
+    'n1-k':       'خبر · 30 ديسمبر 2026',
+    'n1-title':   'المهندس طارق الخثعمي يفوز بالدرع الذهبي في جائزة الذكاء والإبداع العربي',
+    'n1-desc':    'فاز المهندس والمخترع السعودي طارق بن عبدالله الخثعمي بالدرع الذهبي لجائزة الابتكار الشخصي التطبيقي، ضمن فئة الأفراد والمتميزين، في الدورة الثالثة لجائزة الذكاء والإبداع العربي (AICA) لعام 2026، وأعلنت الجائزة فوزه عبر حسابها الرسمي. والجائزة عربية غير ربحية تحتفي بالمبدعين والمبتكرين في 18 دولة عربية، وتُقيَّم المشاركات فيها وفق معايير معلنة تشمل الابتكار والإبداع، والتأثير والنتائج، والاستدامة، ونطاق التطبيق.',
+    'n1-quote':   'وقال الخثعمي: «أعتز بهذا التكريم وأشكر القائمين على الجائزة ولجنة التحكيم. هذا الفوز يحمّلني مسؤولية الاستمرار في تحويل الأفكار إلى حلول تطبيقية تخدم الصناعة والوطن، وأهديه لوالديّ ولكل من علّمني ودعمني».',
+    'n1-link':    'اقرأ إعلان الجائزة',
     'gal-lbl':    'لحظات التكريم',
     'gal-title':  'معرض <span style="color:var(--gold2)">التكريمات</span>',
     'g1-lbl':     'تكريم صاحب السمو الأمير سعود بن نايف',
