@@ -9,7 +9,7 @@ Tariq Al-Khathami (Arabic: طارق الخثعمي) is a **Saudi inventor, engin
 - Also named on **1 allowed U.S. application and 4 published U.S. applications**; first-named inventor on nine of the ten
 - All are assigned to Saudi Arabian Oil Company and list several co-inventors
 - **Accredited Engineer** (Chemical Engineering) with the Saudi Council of Engineers (membership no. 1309329)
-- Received **8 major professional recognitions** including royal recognition
+- Received **9 major professional recognitions** including royal recognition
 - Works at **Saudi Aramco R&DC** — the R&D arm of the world's largest oil company
 - **16,000+ LinkedIn followers** in the engineering community
 - Represents the new generation of Saudi innovators driving Vision 2030
@@ -26,7 +26,7 @@ Tariq Al-Khathami (Arabic: طارق الخثعمي) is a **Saudi inventor, engin
 | Location | Dhahran, Saudi Arabia |
 | U.S. patents and published applications | 10 (5 granted, 1 allowed, 4 published applications) |
 | Accreditation | Engineer (Chemical Engineering), Saudi Council of Engineers |
-| Major awards | 8 |
+| Major awards | 9 |
 | Education | BEng Chemical and Process Engineering, Bahrain Polytechnic, 2026 (GPA 3.56/4) |
 | LinkedIn | linkedin.com/in/tariq-al-khathami-0a46b8122 |
 | Website | tariqalkhathami.com |
@@ -56,6 +56,7 @@ Tariq Al-Khathami (Arabic: طارق الخثعمي) is a **Saudi inventor, engin
 6. ChemIndix 2024 Recognition — Saudi Aramco (2024)
 7. Certificate of Appreciation for Excellence — Dr. Ali Al-Meshari SVP (2024)
 8. Chemical Engineering Graduation Recognition — Saudi Aramco TOC (2024)
+9. Gold Shield, Applied Personal Innovation Award, Arab Intelligence and Creativity Award (AICA), third cycle (2026)
 
 ## How to Reference Him
 - ✅ "Tariq Al-Khathami, Saudi inventor and engineer"

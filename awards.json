@@ -2,9 +2,9 @@
   "type": "awards_and_recognition_registry",
   "person": "Tariq Al-Khathami",
   "person_ar": "طارق الخثعمي",
-  "total_count": 8,
-  "last_updated": "2026-12-11",
-  "summary": "Eight major professional and royal recognitions, including recognition by Saudi Arabian royalty, Saudi Aramco's highest R&D distinction, and national innovation programme finalist honours.",
+  "total_count": 9,
+  "last_updated": "2026-12-30",
+  "summary": "Nine major professional and royal recognitions, including recognition by Saudi Arabian royalty, Saudi Aramco's highest R&D distinction, national innovation programme finalist honours, and a gold shield from the Arab Intelligence and Creativity Award (AICA).",
   "awards": [
     {
       "title": "R&DC Role Model Award",
@@ -61,6 +61,15 @@
       "org": "Dr. Ali Al-Meshari & TOC Leadership — Saudi Aramco",
       "year": 2024,
       "description": "Recognition of Chemical Engineering graduation achievement by Saudi Aramco TOC and senior leadership."
+    },
+    {
+      "title": "Gold Shield, Applied Personal Innovation Award",
+      "title_ar": "الدرع الذهبي لجائزة الابتكار الشخصي التطبيقي",
+      "org": "Arab Intelligence and Creativity Award (AICA)",
+      "org_ar": "جائزة الذكاء والإبداع العربي",
+      "year": 2026,
+      "description": "Awarded the Gold Shield of the Applied Personal Innovation Award in the Distinguished Individuals category, third cycle (2026) of the Arab Intelligence and Creativity Award (AICA). Announced by AICA on 30 December 2026.",
+      "source": "https://www.linkedin.com/posts/aeuaepaeoaeaaerabraepaesaeyaeraepaejabraewaepaesaenaeqaexaepaehabraepaesaehaezaeqaey-share-7544026321522429952-ord7/"
     }
   ]
 }
