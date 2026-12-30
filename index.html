@@ -557,6 +557,9 @@ footer{border-top:1px solid var(--brd);padding:60px 48px;position:relative;z-ind
 .wlink::after{content:'→'}
 .wcard:hover .wlink{gap:10px}
 .ncard .wtitle{font-size:clamp(24px,2.6vw,32px)}
+.nembed{max-width:820px;margin-top:16px;border:1px solid var(--brd);background:var(--bg2);padding:24px;display:flex;justify-content:center}
+.nembed iframe{display:block;width:100%;max-width:504px;height:668px;border:0;background:#fff}
+@media(max-width:600px){.nembed{padding:10px}}
 html[lang="ar"] .ncard .wtitle{font-family:'Noto Naskh Arabic',serif;font-style:normal;font-weight:400;line-height:1.6}
 .fnote{margin-top:14px;font-size:12px;color:var(--soft)}
 
@@ -936,6 +939,9 @@ body.ar .hrule::before{content:'';flex:1;height:1px;background:linear-gradient(t
       <p class="wdesc" id="t-n1-quote">“I am grateful to the award’s organisers and its judging panel,” Al-Khathami said. “This recognition is a responsibility to keep turning ideas into applied solutions that serve industry and the country. I dedicate it to my parents and to everyone who taught and supported me.”</p>
       <span class="wlink" id="t-n1-link">Read the award’s announcement</span>
     </a>
+    <div class="nembed">
+      <iframe src="https://www.linkedin.com/embed/feed/update/urn:li:share:7544026321522429952?collapsed=1" height="668" width="504" frameborder="0" allowfullscreen loading="lazy" title="AICA announcement on LinkedIn"></iframe>
+    </div>
   </div>
 </section>
 
